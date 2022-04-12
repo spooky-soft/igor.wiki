@@ -1,4 +1,6 @@
-I'm only one developer, with fairly limited time. If I have to try and maintain three different code bases-- for Android, iOS, and Desktop-- it's going to be so overwhelming that I'm just not going to get anything done. A cross-platform tool would make things much similar, but the research I've done so far suggests that many cross platform options are dreadfully slow. 
+I'm only one developer, with fairly limited time. If I have to try and maintain three different code bases-- for Android, iOS, and Desktop-- it's going to be so overwhelming that I'm just not going to get anything done. A cross-platform tool would make things much simpler, but the research I've done so far suggests that many cross platform options are dreadfully slow. 
+
+Most of the statistics that I'm going to cite come from the [Stack Overflow 2021 Developer Survey](https://insights.stackoverflow.com/survey/2021) or [GitHut 2.0]( and while that's by no means comprehensively representative of **ALL** developers in the world, . 
 
 # The Candidates
 
@@ -19,6 +21,8 @@ It seems like all of that practice in Dart won't really translate to other proje
 ## .NET MAUI
 
 ### Pros
+
+C# has a pretty substantial marketshare, with 27.86% of respondents having experience
 
 ### Cons
 
