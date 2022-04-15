@@ -28,40 +28,82 @@ For the time being, this is the choice I think I'll end up going with. Even thou
 
 ### ❓ Market Share - 6
 
-SO: 7.03%
+While Flutter and Dart each have similarly low market share, the two of them combined is still more than flutter on its own.
+
+#### Rust
+
+Stack Overflow: 7.03%
+
+GitHub: .7%
+
+#### Flutter/Dart
+
+Stack Overflow: 6.02%/13.55%
+
+GitHub: .7%
 
 ### ✔️ Capability - 9
 
+Flutter is designed to build UI's for all platforms, while Rust can already compile for those same platforms. Combining the two technologies leverages the strength of each, while allowing them to cover for each other's weakness.
+
 ### ✔️ DevX - 8
+
+Rust is famously the most beloved language among its developers, and Dart isn't all that far behind. The only reason this has a lower score compared to Flutter-exclusive is because I've heard Rust has a pretty steep initial learning curve, and I'll have to manage tossing calls back and forth between the front and back ends with FFI's.
+
+Rust: 86.98% Love
+
+Dart: 63.77% Love
+
+Flutter: 72.67% Love
+
+## Tauri
+
+I was reminded of this option in the middle of writing this wiki page. I'd initially dismissed it, because it seems primarily focused on desktop-exclusive development, and yet...
+
+### ✔️ Market Share - 8
+
+While Tauri's [moderate 36.6k GH stars](https://github.com/tauri-apps/tauri) don't earn it a mention on SO's Dev Survey, the front end is built in JavaScript and HTML, the most-known programming language by a **wide** margin. Whichever frontend framework I choose (likely React, depending on the license situation), everyone who knows that framework can help with Igor. That's a *lot* of extra helping hands.
+
+### ❓ Capability - 6
+
+While Tauri's performance cannot be denied, it's not yet ready for mobile, so throwing my hat in with this candidate would be a gamble. It also doesn't have the kind of corporate backing of Flutter or MAUI, so its future is less guaranteed. 
+
+### ✔️ DevX - 7
+
+While most developers know JavaScript, I think even its most avid fans would admit the language has its quirks, somewhat propped up by TypeScript and libraries like React. The only reason this scores 1 lower than Rust + Flutter is because Js seems slightly less enjoyable than Dart.
+
+Rust: 86.98% Love
+
+Javascript: 61.51% Love
+
+React.js: 69.28% Love
 
 ## Flutter
 
 ### ❓ Market Share - 5
 
-Google's pet project seems to be doing pretty well for itself, 139k stars on its Github page, and it seems perfectly suited for Igor in terms of functionality. Its performances benchmarks seem fine, they certainly [blow React Native out of the water](https://medium.com/swlh/flutter-vs-native-vs-react-native-examining-performance-31338f081980), and while [macOS and Linux support is still in beta](https://github.com/flutter/flutter/wiki/Roadmap#desktop), it's at least made it that far. 
+Flutter is all written in Dart, and while Dart is pretty similar to Javascript, there's enough distinct elements that they can't really be considered the same. And unfortunately, Dart really only seems to be used for Flutter. Weirdly enough, it's also the [worst paid language](https://insights.stackoverflow.com/survey/2021#section-top-paying-technologies-top-paying-technologies). I'm not developing Igor to make money, but it's not exactly an encouraging factor.
+
+On the other hand, it has 139k stars on [its Github page](https://github.com/flutter/flutter), and it seems perfectly suited for Igor in terms of functionality.
 
 ### ✔️ Capability - 7
 
-Flutter is all written in Dart, and while Dart is pretty similar to Javascript, there's enough distinct elements that they can't really be considered the same. And unfortunately, Dart really only seems to be used for Flutter. For the Stack Overflow Developer survey, while [2/3 of respondents say they love working in Dart](https://insights.stackoverflow.com/survey/2021#section-most-loved-dreaded-and-wanted-programming-scripting-and-markup-languages), only [6% said they actually used the language](https://insights.stackoverflow.com/survey/2021#section-most-popular-technologies-programming-scripting-and-markup-languages). Weirdly enough, it's also the [worst paid language](https://insights.stackoverflow.com/survey/2021#section-top-paying-technologies-top-paying-technologies). I'm not developing Igor to make money, but it's not exactly an encouraging factor.
-
-It seems like all of that practice in Dart won't really translate to other projects if Flutter's support drops (except at the highest level), and I also want to make Igor as accessible as possible to other developers, God knows I'll need all the help I can get.
+While [macOS and Linux support is still in beta](https://github.com/flutter/flutter/wiki/Roadmap#desktop), it's at least made it that far. Its performances benchmarks seem fine, they certainly [blow React Native out of the water](https://medium.com/swlh/flutter-vs-native-vs-react-native-examining-performance-31338f081980). However, its performance in terms of size and run-time probably doesn't compete super well with Rust integration, given the low-level control Rust can give the developer. Of course, the relevance of that fact varies *wildly*, depending on the application.
 
 ### ✔️ DevX - 9
+
+A well-loved language and a well-loved framework, with the benefits of not needing to integrate two isolated runtime threads.
+
+Dart: 63.77% Love
+
+Flutter: 72.67% Love
 
 ## .NET MAUI
 
 (The artist formerly known as Xamarin)
 
-### ✔️ Market Share - 9
-
-### ❓ Capability - 6
-
-### ✔️ DevX - 7
+It's not yet known how enjoyable it is to work with Xamarin's successor. C#'s market share certainly dwarfs that of Rust or Dart, but the MAUI team [has stated](https://www.youtube.com/watch?v=Gkg046mYE3M) there are currently no plans to deploy to Linux.
 
 ## Qt
 
-### ✔️ Market Share - 7
-
-### ❓ Capability - 5
-
-### ❌ DevX - 2
+Most developers seem to dread working with the tools, for both Qt and C++, as well as Qt's license being pretty contagious. Despite C++'s market share, it's just not worth dealing with for new projects.
