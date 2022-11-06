@@ -18,3 +18,4 @@ A page view would have two panes (on screens with sufficient width). One pane wo
 
 ### Generators
 
+"Generators" are a way to return a random value from a list, with a few different options. Sometimes that returned item is `""`, meaning empty space.
