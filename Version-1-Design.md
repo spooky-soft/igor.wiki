@@ -18,4 +18,16 @@ A page view would have two panes (on screens with sufficient width). One pane wo
 
 ### Generators
 
-"Generators" are a way to return a random value from a list, with a few different options. Sometimes that returned item is `""`, meaning empty space.
+"Generators" are a way to return a random value from a list, with a few different options. Sometimes that returned item is `""`, meaning empty space. Notes should automatically consolidate excessive white space.
+
+#### Even
+
+All items in a generator have an equal chance of being selected.
+
+#### Weighted
+
+Each option in the Generator is given a weight, and the weight becomes the chance to return that option out of all options.
+
+#### Range
+
+The generator has a range of numbers (such as a dice roll), with results tied to one roll, or a range of rolls.
